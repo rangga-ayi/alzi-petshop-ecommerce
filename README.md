@@ -17,7 +17,7 @@ A web-based e-commerce and stock management application designed for pet shop op
 
 ---
 
-## ✨ Main Features
+## Main Features
 
 - [x] **Product & Inventory Management (Full CRUD):**
   - Sellers can add, update, delete, and monitor product stock with real-time "Out of Stock" status.
@@ -38,7 +38,7 @@ A web-based e-commerce and stock management application designed for pet shop op
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 <div align="center">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
@@ -50,7 +50,7 @@ A web-based e-commerce and stock management application designed for pet shop op
 
 ---
 
-## 🚀 Installation & Local Setup
+## Installation & Local Setup
 
 ### **1. Prerequisites**
 - Local Web Server: [XAMPP](https://www.apachefriends.org/) (PHP 7.4 or 8.x + MySQL + Apache)
@@ -76,7 +76,7 @@ A web-based e-commerce and stock management application designed for pet shop op
 
 ---
 
-## 📸 Application Preview
+## Application Preview
 
 <details open>
 <summary><b>Click to toggle preview screenshots</b></summary>
@@ -90,7 +90,7 @@ A web-based e-commerce and stock management application designed for pet shop op
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 .
@@ -120,13 +120,13 @@ A web-based e-commerce and stock management application designed for pet shop op
 
 ---
 
-## 👥 Contributors
+## Contributors
 
 * **Rangga Ayi Pratama** ([@rangga-ayi](https://github.com/rangga-ayi))
 * **Aditiya Alif As Siddiq** ([@aditiya-alif](https://github.com/aditiya-alif))
 
 ---
 
-## ⚖️ License
+## License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for details.
